@@ -937,6 +937,17 @@ export const MCP_CATALOG: CatalogEntry[] = [
     category: "Data and money",
   },
   {
+    id: "specstream",
+    name: "SpecStream",
+    domain: "specstream.ai",
+    mark: "search",
+    blurb: "Web search with sources and dates, and the text of the pages it finds.",
+    url: "https://api.specstream.ai/mcp?tools=search",
+    auth: "token",
+    tokenHint: "A SpecStream API key, from specstream.ai.",
+    category: "Data and money",
+  },
+  {
     id: "mapbox",
     name: "Mapbox",
     domain: "mapbox.com",
